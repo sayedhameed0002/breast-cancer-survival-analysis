@@ -235,9 +235,9 @@ elif page == "Patient Information":
         "Tumor Stage": tumor_stage
     }
 
-        st.session_state["input_data"] = input_data
+          st.session_state["input_data"] = input_data
 
-        st.success("Sample information saved successfully!")
+          st.success("Sample information saved successfully!")
 
 elif page == "Prediction":
     st.title("10-Year Mortality Prediction")
